@@ -20,6 +20,7 @@ window.WORKS = [
     image: "images/football-board.png",
     imageNote: "지어낸 선수 위치로 그린 예시 작전판",
     version: "1.8",
+    code: "https://github.com/chlgmlqja878-max/football-analyzer",
     started: "2026-12-24",
     updated: "2026-12-30",
     downloads: {

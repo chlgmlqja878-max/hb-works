@@ -100,7 +100,7 @@
       <ol class="stages">${w.stages.map(([n, m]) => `<li class="stage${m === top ? " top1" : ""}"><span class="chip">${esc(n)}</span><div class="bar"><i style="height:${Math.max(6, (m / top) * 100)}%"></i></div><strong class="num">${Math.floor(m / 60)}<small>시간</small> ${m % 60}<small>분</small></strong></li>`).join("")}</ol></section>
       <div class="three"><section class="card"><h2>쓴 토큰</h2><p class="big">${many(all)}</p><ul class="rows">${kinds.map(([n, k, t]) => `<li><div class="pair"><span>${n}</span><span class="num">${many(w.tokens[k])} <span class="dim">${share(w.tokens[k])}</span></span></div><small>${t}</small></li>`).join("")}</ul><small class="dim">토큰은 AI가 글을 읽고 쓰는 단위예요.</small></section>
       <section class="card steps" id="steps"><div class="head"><h2>내려받은 다음</h2></div><ol class="rows">${w.steps.map(([a, b], i) => `<li class="with"><span class="chip mark num">${i + 1}</span><div><b>${esc(a)}</b><small>${esc(b)}</small></div></li>`).join("")}</ol></section>
-      <section class="card"><div class="head"><h2>새로워진 점</h2></div><ul class="rows">${w.news.map(([v, t]) => `<li class="with"><span class="chip num">${esc(v)}</span><span>${esc(t)}</span></li>`).join("")}</ul></section></div>`;
+      <section class="card"><div class="head"><h2>새로워진 점</h2></div><ul class="rows">${w.news.map(([v, t]) => `<li class="with"><span class="chip num">${esc(v)}</span><span>${esc(t)}</span></li>`).join("")}</ul>${w.code ? `<a class="pill soft more" href="${esc(w.code)}" target="_blank" rel="noopener">${icon("link")}프로그램 코드 보기</a>` : ""}</section></div>`;
     $("main").querySelector(".top h1").remove();
     $("main").querySelector(".top [data-copy]").style.marginLeft = "auto";
   }
