@@ -22,10 +22,10 @@ window.WORKS = [
     version: "1.8",
     code: "https://github.com/chlgmlqja878-max/football-analyzer",
     started: "2026-12-24",
-    updated: "2026-12-30",
+    updated: "2026-12-31",
     downloads: {
       windows: { file: "https://github.com/chlgmlqja878-max/football-analyzer/releases/download/v1.8/football-1.8-windows.zip", size: "289MB", need: "Windows 10, 11 (64비트)" },
-      mac: { file: "", size: "", need: "M1 이후 Mac, macOS 15 이상", wait: "Mac용은 지금 만들고 있어요" },
+      mac: { file: "https://github.com/chlgmlqja878-max/football-analyzer/releases/download/v1.8/football-1.8-mac.zip", size: "324MB", need: "시험판, macOS 15 이상" },
     },
     steps: {
       windows: [
@@ -36,7 +36,7 @@ window.WORKS = [
       mac: [
         ["앱 옮기기", "받은 파일을 두 번 누르고, 나온 앱을 '응용 프로그램' 폴더로 옮기세요."],
         ["설명서 보기", "처음 켤 때 Mac이 확인을 물어요. 함께 든 '처음 켜는 방법' 문서를 따라 하세요."],
-        ["프로그램 켜기", "그다음부터는 앱을 두 번 누르면 켜져요."],
+        ["프로그램 켜기", "Rosetta를 설치하겠냐고 물으면 '설치'를 누르세요. Apple이 만든 도구예요. 그다음부터는 앱을 두 번 누르면 켜져요."],
       ],
     },
     news: [
